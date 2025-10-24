@@ -400,9 +400,9 @@ The JSON is also echoed to stdout for immediate visibility.
 - [ ] Admin panel for configuring fields and validators
 - [ ] Analytics dashboard (submission times, common errors)
 - [ ] Integration with external insurance APIs
-- [ ] Role-based access control (RBAC)
-- [ ] Automated testing with Playwright for E2E flows
+- [ ] Integration with external chat platforms
 - [ ] Docker containerization and CI/CD pipeline
+- [ ] Dynamic text prompts based on AI
 
 
 ## Assumptions
