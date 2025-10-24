@@ -1,0 +1,11 @@
+src/
+tests/
+.eslintrc.cjs
+.prettierrc
+tsconfig.json
+vitest.config.ts
+*.md
+!README.md
+.gitignore
+out/
+
